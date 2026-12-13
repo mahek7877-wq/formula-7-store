@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Gold theme defaults. Overridden at runtime from Admin → Brand (see src/lib/color.ts) */
+    --background: 43 100% 98%;        /* #FFFCF5 ivory */
+    --foreground: 38 27% 10%;         /* #1F1A12 */
+    --card: 0 0% 100%;
+    --card-foreground: 38 27% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 38 27% 10%;
+    --primary: 43 82% 31%;            /* #8F6B0E deep antique gold */
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 46 65% 52%;      /* #D4AF37 */
+    --primary-dark: 41 85% 22%;
+    --brand-soft: 45 70% 94%;
+    --secondary: 43 40% 94%;
+    --secondary-foreground: 38 27% 10%;
+    --muted: 43 40% 95%;
+    --muted-foreground: 35 10% 38%;
+    --accent: 45 55% 93%;
+    --accent-foreground: 41 85% 22%;
+    --gold: 46 65% 52%;               /* #D4AF37 metallic gold */
+    --gold-foreground: 38 27% 10%;
+    --gold-soft: 46 80% 94%;
+    --gold-ink: 41 85% 24%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 42 35% 85%;
+    --input: 42 30% 82%;
+    --ring: 43 82% 38%;
+    --radius: 0.85rem;
+  }
+
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  :focus-visible { @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background; }
+}
+
+@layer utilities {
+  /* Metallic gold surfaces */
+  .bg-gold-gradient {
+    background-image: linear-gradient(135deg, hsl(var(--primary-light)) 0%, hsl(var(--primary)) 45%, hsl(var(--primary-dark)) 100%);
+  }
+  .text-gold-gradient {
+    background-image: linear-gradient(180deg, #F7E08A 0%, #D4AF37 45%, #9C7410 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .gold-ring { box-shadow: 0 0 0 1px hsl(var(--primary-light) / .6), 0 10px 30px -12px hsl(var(--primary) / .45); }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .animate-marquee { animation: marquee 35s linear infinite; }
+  [dir="rtl"] .animate-marquee { animation-direction: reverse; }
+  @media (prefers-reduced-motion: reduce) { .animate-marquee { animation: none; } }
+  .glass { @apply bg-background/75 backdrop-blur-xl supports-[backdrop-filter]:bg-background/60; }
+  .text-balance { text-wrap: balance; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, hsl(var(--border) / .6) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--border) / .6) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
+
+/* Printing (Admin → shipping label / invoice): only #print-area is printed */
+@media print {
+  body * { visibility: hidden !important; }
+  #print-area, #print-area * { visibility: visible !important; }
+  html, body { height: auto !important; overflow: visible !important; }
+  #root { display: none !important; }
+  [role="dialog"] { position: static !important; transform: none !important; max-height: none !important; overflow: visible !important; box-shadow: none !important; border: 0 !important; padding: 0 !important; width: 100% !important; max-width: none !important; }
+  #print-area { position: absolute; inset: 0 auto auto 0; width: 100%; }
+  .no-print { display: none !important; }
+  @page { margin: 10mm; }
+}

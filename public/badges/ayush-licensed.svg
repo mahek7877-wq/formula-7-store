@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7E08A"/><stop offset=".45" stop-color="#D4AF37"/><stop offset="1" stop-color="#8A6410"/>
+    </linearGradient>
+    <path id="top" d="M33,100 a67,67 0 0,1 134,0"/>
+    <path id="bot" d="M24,100 a76,76 0 0,0 152,0"/>
+  </defs>
+  <circle cx="100" cy="100" r="98" fill="url(#g)"/>
+  <circle cx="100" cy="100" r="86" fill="#14532D"/>
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#F7E08A" stroke-width="1.5"/>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#F7E08A" letter-spacing="1.5">
+    <textPath href="#top" startOffset="50%" text-anchor="middle">AYURVEDIC PRODUCT</textPath>
+  </text>
+  <line x1="52" y1="78" x2="148" y2="78" stroke="#F7E08A" stroke-width="1"/>
+  <text x="100" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800" fill="#FFFFFF">AYUSH</text>
+  <line x1="52" y1="122" x2="148" y2="122" stroke="#F7E08A" stroke-width="1"/>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#F7E08A" letter-spacing="3">
+    <textPath href="#bot" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">LICENSED</textPath>
+  </text>
+</svg>
