@@ -111,7 +111,7 @@ export function SettingsTab() {
             <Field label="Support email">
               <Input type="email" value={d.support_email} onChange={(e) => set("support_email", e.target.value)} />
             </Field>
-            <Field label="Primary WhatsApp" hint="Receives customer messages, e.g. 917020303825">
+            <Field label="Primary WhatsApp" hint="Receives customer messages, e.g. 917888087666">
               <Input value={d.whatsapp_primary} onChange={(e) => set("whatsapp_primary", e.target.value)} />
             </Field>
             <Field label="Secondary WhatsApp">
