@@ -7,9 +7,12 @@ import { ta } from "./locales/ta";
 import { bn } from "./locales/bn";
 import { ne } from "./locales/ne";
 import { ar } from "./locales/ar";
+import { zh } from "./locales/zh";
+import { ja } from "./locales/ja";
+import { ru } from "./locales/ru";
 import { getLanguage, LANGUAGES, type LangCode, type Language } from "./languages";
 
-const DICTS: Record<LangCode, Dict> = { en, hi, mr, gu, ta, bn, ne, ar };
+const DICTS: Record<LangCode, Dict> = { en, hi, mr, gu, ta, bn, ne, ar, zh, ja, ru };
 const STORAGE_KEY = "f7_lang";
 
 type Vars = Record<string, string | number>;

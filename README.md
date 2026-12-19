@@ -2,11 +2,11 @@
 
 React 18 + TypeScript + Vite + Tailwind + shadcn/ui + Supabase. Lovable-compatible layout.
 
-- **Store** (`/`): gold theme, big banner + scrolling strip, 2 awareness videos + description, Buy Now drawer, Razorpay checkout, order receipt, order tracker, support/callback form, certificate badges (tap → PDF), **8 languages with country flags**.
+- **Store** (`/`): gold theme, big banner + scrolling strip, 2 awareness videos + description, Buy Now drawer, Razorpay checkout, order receipt, order tracker, support/callback form, certificate badges (tap → PDF), **11 languages with country flags**.
 - **Admin** (`/admin`): Orders & CRM, Products & Photos, **Homepage** (banner, videos, description), Brand & Certificates (colours, badges, certificate PDFs), Support Inbox, Store & Razorpay settings.
 
 ### Languages
-English 🇬🇧, हिन्दी 🇮🇳, मराठी 🇮🇳, ગુજરાતી 🇮🇳, தமிழ் 🇮🇳, বাংলা 🇧🇩, नेपाली 🇳🇵, العربية 🇦🇪 (right-to-left).
+English 🇬🇧, हिन्दी 🇮🇳, मराठी 🇮🇳, ગુજરાતી 🇮🇳, தமிழ் 🇮🇳, বাংলা 🇧🇩, नेपाली 🇳🇵, العربية 🇦🇪 (right-to-left), 简体中文 🇨🇳, 日本語 🇯🇵, Русский 🇷🇺.
 - The language picker is in the header and footer. The choice is remembered, and the first visit follows the phone's language.
 - **What gets translated:** all store buttons, labels, checkout, tracking, support and the default badge names.
 - **What stays as you typed it in Admin:** product names/descriptions, hero text, the description section and policies.

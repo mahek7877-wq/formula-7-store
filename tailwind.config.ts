@@ -8,7 +8,7 @@ export default {
     container: { center: true, padding: "1rem", screens: { "2xl": "1280px" } },
     extend: {
       fontFamily: {
-        sans: ["Inter", "'Noto Sans Devanagari'", "'Noto Sans Gujarati'", "'Noto Sans Tamil'", "'Noto Sans Bengali'", "'Noto Sans Arabic'", "system-ui", "sans-serif"],
+        sans: ["Inter", "'Noto Sans Devanagari'", "'Noto Sans Gujarati'", "'Noto Sans Tamil'", "'Noto Sans Bengali'", "'Noto Sans Arabic'", "'Noto Sans SC'", "'Noto Sans JP'", "system-ui", "sans-serif"],
         hindi: ["'Noto Sans Devanagari'", "Inter", "sans-serif"],
         display: ["'Playfair Display'", "Georgia", "serif"],
       },
