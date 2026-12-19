@@ -180,7 +180,7 @@ export const DEFAULT_SETTINGS: StoreSettings = {
   whatsapp_secondary: "",
   phone_primary: "+91 7888 087 666",
   phone_secondary: "",
-  support_email: "support@formula-7.com",
+  support_email: "support@formula7.store",
   store_address: "Shop No. 122, Mayur Trade Center, Chinchwad Station Rd, Chinchwad, Pimpri-Chinchwad, Pune, Maharashtra 411019",
   gstin: "",
   label_sender_name: "F7 Dispatch",
@@ -220,7 +220,7 @@ export const DEFAULT_SETTINGS: StoreSettings = {
   videos: [],
   about_blocks: DEFAULT_ABOUT_BLOCKS,
   policy_privacy:
-    "## What we collect\nWhen you order, we collect your name, mobile/WhatsApp number, email and delivery address — only what is needed to deliver your order and contact you about it.\nPayments are processed by Razorpay. We never see or store your card, UPI PIN or net-banking credentials.\n## How we use it\nTo process, ship and support your order, and to send updates by SMS, WhatsApp or email. We never sell or rent your personal information.\n## Discreet & confidential\nAll orders ship in plain, unbranded packaging with no product names on the outside.\n## Contact\nFor any privacy request, write to support@formula-7.com.",
+    "## What we collect\nWhen you order, we collect your name, mobile/WhatsApp number, email and delivery address — only what is needed to deliver your order and contact you about it.\nPayments are processed by Razorpay. We never see or store your card, UPI PIN or net-banking credentials.\n## How we use it\nTo process, ship and support your order, and to send updates by SMS, WhatsApp or email. We never sell or rent your personal information.\n## Discreet & confidential\nAll orders ship in plain, unbranded packaging with no product names on the outside.\n## Contact\nFor any privacy request, write to support@formula7.store.",
   policy_terms:
     "## 18+ only\nThis is an adult wellness store. By placing an order you confirm that you are 18 years of age or older.\n## Products & information\nOur products are Ayurvedic / herbal wellness products and personal wellness devices. Information on this site is for general wellness purposes and is not medical advice. Results vary from person to person.\n## Pricing & payment\nAll prices are in Indian Rupees (₹). Payments are securely processed by Razorpay.\n## Governing law\nThese terms are governed by the laws of India, with jurisdiction in Pune, Maharashtra.",
   policy_refund:

@@ -22,7 +22,7 @@ npm run dev
 ```
 - Store: http://localhost:8080
 - Admin: http://localhost:8080/admin. Without Supabase it asks for a **local demo login**:
-  - ID: `admin@formula-7.com`
+  - ID: `admin@formula7.store`
   - Password: `formula7admin`
 
   You can change these with `VITE_DEMO_ADMIN_EMAIL` / `VITE_DEMO_ADMIN_PASSWORD` in `.env`. The demo shows sample orders, and changes are not saved.
@@ -53,7 +53,7 @@ Without Supabase, the store runs from the defaults in `src/data/defaults.ts`. Or
    - In Supabase → Authentication → URL Configuration, set **Site URL** to your store URL so confirmation/reset links open the right site.
    - **Forgot password?** is on the login screen. **Change password** is in the admin header.
    - To add a second admin later, create their account, then run in SQL Editor:
-     `insert into public.admin_users (user_id) select id from auth.users where email = 'staff@formula-7.com';`
+     `insert into public.admin_users (user_id) select id from auth.users where email = 'staff@formula7.store';`
 5. Open `/admin` and log in.
 
 ## 3. Razorpay

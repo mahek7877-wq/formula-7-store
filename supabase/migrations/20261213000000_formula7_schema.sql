@@ -71,7 +71,7 @@ create table if not exists public.store_settings (
   whatsapp_secondary      text not null default '',
   phone_primary           text not null default '+91 7888 087 666',
   phone_secondary         text not null default '',
-  support_email           text not null default 'support@formula-7.com',
+  support_email           text not null default 'support@formula7.store',
   store_address           text not null default '',
   gstin                   text not null default '',
   label_sender_name       text not null default 'F7 Dispatch',
@@ -346,7 +346,7 @@ insert into public.store_settings (
   'Your Strength.',
   'Time-tested Ayurvedic herbs like Ashwagandha, Shilajit & Safed Musli — delivered in 100% discreet packaging. No signup. Pay in one step with UPI, cards or net banking.',
   '[{"value":"1 Lakh+","label":"Happy Customers"},{"value":"100%","label":"Discreet Packaging"},{"value":"7–10 Days","label":"Pan-India Delivery"}]'::jsonb,
-  E'## What we collect\nWhen you order, we collect your name, mobile/WhatsApp number, email and delivery address — only what is needed to deliver your order and contact you about it.\nPayments are processed by Razorpay. We never see or store your card, UPI PIN or net-banking credentials.\n## How we use it\nTo process, ship and support your order, and to send updates by SMS, WhatsApp or email. We never sell or rent your personal information.\n## Discreet & confidential\nAll orders ship in plain, unbranded packaging with no product names on the outside.\n## Contact\nFor any privacy request, write to support@formula-7.com.',
+  E'## What we collect\nWhen you order, we collect your name, mobile/WhatsApp number, email and delivery address — only what is needed to deliver your order and contact you about it.\nPayments are processed by Razorpay. We never see or store your card, UPI PIN or net-banking credentials.\n## How we use it\nTo process, ship and support your order, and to send updates by SMS, WhatsApp or email. We never sell or rent your personal information.\n## Discreet & confidential\nAll orders ship in plain, unbranded packaging with no product names on the outside.\n## Contact\nFor any privacy request, write to support@formula7.store.',
   E'## 18+ only\nThis is an adult wellness store. By placing an order you confirm that you are 18 years of age or older.\n## Products & information\nOur products are Ayurvedic / herbal wellness products and personal wellness devices. Information on this site is for general wellness purposes and is not medical advice. Results vary from person to person.\n## Pricing & payment\nAll prices are in Indian Rupees (₹). Payments are securely processed by Razorpay.\n## Governing law\nThese terms are governed by the laws of India, with jurisdiction in Pune, Maharashtra.',
   E'## Shipping\nFree shipping on orders of ₹1,000 and above; a flat ₹60 fee applies below that. Estimated delivery: 7–10 business days across India, in 100% discreet packaging.\n## Returns & refunds\nFor hygiene and safety reasons, opened or used personal wellness items are non-returnable and non-refundable.\nIf your order arrives damaged, incorrect or incomplete, contact us within 48 hours of delivery with your Order ID and an unboxing photo/video.\n## Cancellations\nOrders can be cancelled before dispatch via WhatsApp or email. Approved refunds go back to the original payment method.',
   'Our products are Ayurvedic / herbal wellness products and are not intended to diagnose, treat, cure or prevent any disease. Results may vary. Consult a qualified healthcare practitioner before use, especially if you have a medical condition, take medication, or have known allergies. Keep out of reach of children. For adults 18+ only.'
@@ -401,4 +401,4 @@ on conflict (id) do nothing;
 -- ═══════════════════════════════ ADMIN LOGIN ═══════════════════════════════
 -- Easiest: open /admin → "Create admin account". The first account becomes admin automatically.
 -- Manual alternative (e.g. to add a 2nd admin later):
---    insert into public.admin_users (user_id) select id from auth.users where email = 'staff@formula-7.com';
+--    insert into public.admin_users (user_id) select id from auth.users where email = 'staff@formula7.store';

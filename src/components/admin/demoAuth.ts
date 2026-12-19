@@ -5,7 +5,7 @@
  * You can change the demo credentials in .env: VITE_DEMO_ADMIN_EMAIL / VITE_DEMO_ADMIN_PASSWORD
  */
 export const DEMO_LOGIN = {
-  email: (import.meta.env.VITE_DEMO_ADMIN_EMAIL as string | undefined) || "admin@formula-7.com",
+  email: (import.meta.env.VITE_DEMO_ADMIN_EMAIL as string | undefined) || "admin@formula7.store",
   password: (import.meta.env.VITE_DEMO_ADMIN_PASSWORD as string | undefined) || "formula7admin",
 };
 
