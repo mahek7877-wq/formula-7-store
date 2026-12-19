@@ -31,7 +31,7 @@ export function OrdersTab() {
   const { data: orders = [], isLoading, refetch, isFetching } = useOrders();
   const { data: products = [] } = useProducts(true);
   const settings = useStoreSettings();
-  const [filter, setFilter] = useState<Filter>("Paid");
+  const [filter, setFilter] = useState<Filter>("All");
   const [q, setQ] = useState("");
   const [openId, setOpenId] = useState<string | null>(null);
 
